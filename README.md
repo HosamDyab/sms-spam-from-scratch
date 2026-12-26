@@ -8,6 +8,10 @@ A Naive Bayes filter for SMS spam and smishing, written without NumPy or scikit-
 
 ![sms-spam-from-scratch running in a terminal](docs/screenshot.webp)
 
+### [Try it in your browser](https://hosamdyab.github.io/#try)
+
+Paste your own text and see the result. Nothing is sent anywhere: the browser version gives the same answers as this Python version.
+
 ## Install and run
 
 ```bash
