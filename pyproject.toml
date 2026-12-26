@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sms-spam-from-scratch"
+description = "Naive Bayes spam and smishing filter without ML libraries"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Hosam Dyab" }]
+dynamic = ["version"]
+
+[project.optional-dependencies]
+dev = ["pytest", "ruff"]
+
+[project.scripts]
+sms-spam = "spam_nb.cli:main"
+
+[tool.setuptools]
+packages = ["spam_nb"]
+
+[tool.setuptools.dynamic]
+version = { attr = "spam_nb.__version__" }
+
+[tool.ruff]
+line-length = 110
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
