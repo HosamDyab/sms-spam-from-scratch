@@ -1,3 +1,5 @@
+![sms-spam-from-scratch, by Hosam Dyab](docs/banner.webp)
+
 # sms-spam-from-scratch
 
 [![CI](https://github.com/HosamDyab/sms-spam-from-scratch/actions/workflows/ci.yml/badge.svg)](https://github.com/HosamDyab/sms-spam-from-scratch/actions/workflows/ci.yml)
@@ -59,6 +61,10 @@ What made the difference:
 ## Limits
 
 The messages are English and were collected before 2012. German or Arabic text, and today's parcel scams, need new training data.
+
+## Tests
+
+![Test run of sms-spam-from-scratch, shortened](docs/tests.webp)
 
 ## Development
 
