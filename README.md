@@ -4,6 +4,8 @@
 
 A Naive Bayes filter for SMS spam and smishing, written without NumPy or scikit-learn. The mathematics is about 40 lines of Python, and every decision can be explained word by word.
 
+![sms-spam-from-scratch running in a terminal](docs/screenshot.webp)
+
 ## Install and run
 
 ```bash
